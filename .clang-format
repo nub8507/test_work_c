@@ -1,0 +1,14 @@
+# Базовый стиль, например, Google
+BasedOnStyle: Google
+
+# Длина строки
+ColumnLimit: 180
+
+# Отступ в 4 пробела
+IndentWidth: 4
+
+# Фигурные скобки на новой строке для функций
+BreakBeforeBraces: Allman
+
+# Расположение звёздочки у указателя (рядом с именем)
+PointerAlignment: Right
